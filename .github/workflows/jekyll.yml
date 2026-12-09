@@ -11,8 +11,8 @@ on:
   push:
     branches: ["add_jekyll"]
 
-#  schedule:
-#    - cron: '50 10 * * *'
+  schedule:
+    - cron: '26 21 * * *'
 #      timezone: "America/New_York"
 
   # Allows you to run this workflow manually from the Actions tab
