@@ -30,9 +30,9 @@ rss: ""
 
 # Build settings
 theme: minima
-#plugins:
+plugins:
 #  - jekyll-sitemap
-#  - jekyll-feed
+  - jekyll-feed
 
 # Exclude from processing.
 # The following items will not be processed, by default.
@@ -47,7 +47,7 @@ theme: minima
 #   - .sass-cache/
 #   - .jekyll-cache/
 #   - gemfiles/
-#    Gemfile
+#    Gemfil
 #    Gemfile.lock
 #   - node_modules/
 #   - vendor/bundle/
