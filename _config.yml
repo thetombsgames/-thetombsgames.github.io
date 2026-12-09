@@ -32,7 +32,7 @@ github_username:  jekyll
 # Build settings
 theme: minima
 plugins:
-  - jekyll-feed
+#  - jekyll-feed
 
 # Exclude from processing.
 # The following items will not be processed, by default.
@@ -47,7 +47,7 @@ plugins:
 #   - .jekyll-cache/
 #   - gemfiles/
 #   - Gemfile
-#   - Gemfile.lock
+#    Gemfile.lock
 #   - node_modules/
 #   - vendor/bundle/
 #   - vendor/cache/
