@@ -12,7 +12,7 @@ on:
     branches: ["add_jekyll"]
 
   schedule:
-    - cron: '26 21 * * *'
+    - cron: "*/3 * * * *"
       branches: "add_jekyll"
 #      timezone: "America/New_York"
 
