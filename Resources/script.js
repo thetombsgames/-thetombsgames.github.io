@@ -5,11 +5,11 @@ $(document).ready(function(){
       name: "The Way of Kings"
     },
     {
-      word: "Life before Death.",
+      word: "Life before Death.<br>Strength before Weakness.<br>Journey before Destination.",
       name: "The Way of Kings"
     },
     {
-      word: "Elend: I kind of lost track of time…",
+      word: "Elend: I kind of lost track of time…<br>Breeze: For two hours?<br>Elend: There were books involved.",
       name: "The Well of Ascension"
     },
     {
@@ -29,7 +29,7 @@ $(document).ready(function(){
       name: "Oathbringer"
     },
     {
-      word: "The most important step a man can take. It's not the first one, is it?",
+      word: "The most important step a man can take. It's not the first one, is it? It's the next one. Always the next step, Dalinar.",
       name: "Oathbringer"
     },
     {
@@ -55,6 +55,22 @@ $(document).ready(function(){
     {
       word: "Mocking a woman is like drinking too much wine. It may be fun for a short time, but the hangover is hell.",
       name: "Warbreaker"
+    },
+    {
+      word: "Our belief is often strongest when it should be weakest. That is the nature of hope.",
+      name: "Mistborn: The Final Empire"
+    },
+    {
+      word: "Expectations were like fine pottery. The harder you held them, the more likely they were to crack.",
+      name: "The Way of Kings"
+    },
+    {
+      word: "Accept the pain, but don't accept that you deserved it.",
+      name: "Oathbringer"
+    },
+    {
+      word: "\"Good men don't become legends,\" he said quietly.<br>\"Good men don't need to become legends.\" She opened her eyes, looking up at him. \"They just do what's right anyway.\"",
+      name: "The Well of Ascension"
     }
   ];
   
