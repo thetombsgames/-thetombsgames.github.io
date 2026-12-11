@@ -10,7 +10,7 @@ permalink: /games/
   {% assign tag_name_pretty = tag_name | replace: "_", " " | capitalize %}
   <div class="tag-list">
     <div id="#{{ tag_name | slugize }}"></div>
-    <h4> {{ tag_name }}: </h4>
+    <h4> {{ tag_name }} </h4>
     <a name="{{ tag_name | slugize }}"></a>
     <ul class="post-list post-list-narrow">
      {% for post in site.tags[tag_name] %}
