@@ -1,5 +1,6 @@
 ---
 layout: default
+tags: wordle
 ---
 
 <script id="pm-script" src="https://puzzleme.amuselabs.com/pmm/js/puzzleme-embed.js"></script>

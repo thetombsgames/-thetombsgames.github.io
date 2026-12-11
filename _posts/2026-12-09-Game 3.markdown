@@ -1,7 +1,7 @@
 ---
 layout: default
 date:   2026-12-09 04:45:05 -0500
-categories: jekyll update
+tags: wordle
 ---
 
 <script id="pm-script" src="https://puzzleme.amuselabs.com/pmm/js/puzzleme-embed.js"></script>

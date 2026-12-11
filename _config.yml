@@ -31,7 +31,6 @@ rss: ""
 # Build settings
 theme: minima
 plugins:
-#  - jekyll-sitemap
   - jekyll-feed
 
 # Exclude from processing.
@@ -47,7 +46,7 @@ plugins:
 #   - .sass-cache/
 #   - .jekyll-cache/
 #   - gemfiles/
-#    Gemfil
+#    Gemfi
 #    Gemfile.lock
 #   - node_modules/
 #   - vendor/bundle/
