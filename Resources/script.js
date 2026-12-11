@@ -56,7 +56,6 @@ $(document).ready(function(){
       word: "Mocking a woman is like drinking too much wine. It may be fun for a short time, but the hangover is hell.",
       name: "Warbreaker"
     }
-
   ];
   
   $("#new-quote").click(function(){
