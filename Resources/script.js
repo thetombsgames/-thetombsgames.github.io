@@ -78,6 +78,7 @@ $(document).ready(function(){
     var random = Math.floor((Math.random() * quotes.length) + 1); 
     $("#text").html("\""+quotes[random].word+"\"");
     $("#author").html("- "+quotes[random].name);
+    event.preventDefault();
   });
 
   var random = Math.floor((Math.random() * quotes.length) + 1);
