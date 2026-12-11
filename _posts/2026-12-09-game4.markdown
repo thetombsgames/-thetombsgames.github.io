@@ -10,5 +10,5 @@ tags: wordle
     PM_Config.PM_BasePath = "https://puzzleme.amuselabs.com/pmm/";
 </script>
 <!-- Specifies the puzzle to be embedded on the page. -->
-<div class="pm-embed-div" data-id="check" data-set="bf8801ddde21d020e767cbd06e7fa4e6c56ea3a0103585be112b3313e173f41f" data-puzzletype="wordrow" data-height="650px" data-mobilemargin="10px"></div>
+<div class="pm-embed-div" data-id="check" data-set="bf8801ddde21d020e767cbd06e7fa4e6c56ea3a0103585be112b3313e173f41f" data-puzzletype="wordrow" data-height="700px" data-mobilemargin="10px"></div>
 
