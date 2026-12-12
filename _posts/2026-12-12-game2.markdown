@@ -1,7 +1,7 @@
 ---
 layout: default
-date:   2026-12-10 04:45:05 -0500
-tags: wordle
+tags: Slide
+date: 2026-12-12 12:00:00 -0500
 ---
 
 <script id="pm-script" src="https://puzzleme.amuselabs.com/pmm/js/puzzleme-embed.js"></script>
@@ -10,5 +10,5 @@ tags: wordle
     PM_Config.PM_BasePath = "https://puzzleme.amuselabs.com/pmm/";
 </script>
 <!-- Specifies the puzzle to be embedded on the page. -->
-<div class="pm-embed-div" data-id="check" data-set="bf8801ddde21d020e767cbd06e7fa4e6c56ea3a0103585be112b3313e173f41f" data-puzzletype="wordrow" data-height="700px" data-mobilemargin="10px"></div>
+<div class="pm-embed-div" data-id="game2" data-set="bf8801ddde21d020e767cbd06e7fa4e6c56ea3a0103585be112b3313e173f41f" data-puzzletype="slide" data-height="700px" data-mobilemargin="10px"></div>
 
