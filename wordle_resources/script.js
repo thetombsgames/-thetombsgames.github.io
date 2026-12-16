@@ -13002,27 +13002,46 @@ const FLIP_ANIMATION_DURATION = 500
 const DANCE_ANIMATION_DURATION = 500
 const keyboard = document.querySelector("[data-keyboard]")
 const alertContainer = document.querySelector("[data-alert-container]")
-const offsetFromDate = new Date(2026, 11, 13)
+const winAlertContainer = document.querySelector("[win-alert-container]")
+const offsetFromDate = new Date(2026, 11, 14)
+const pageURL = new URL(document.URL)
+const pageKey = pageURL.pathname
+
 const msOffset = Date.now() - offsetFromDate
 const dayOffset = msOffset / 1000 / 60 / 60 / 24
 const wordIndex = Math.floor(dayOffset)
 const targetQuote = targetQuotes[wordIndex]
 const targetWord = targetWords[wordIndex]
+var wonGame = "False"
 var withoutGreen = targetWord
-var resultsArray = []
+var results = ""
 var guessGrid = document.querySelector("[data-guess-grid]")
 
-
 if (typeof(Storage) !== "undefined") {
-  if (localStorage.guessGrid_default) {
-    guessGrid.innerHTML = localStorage.getItem("guessGrid_default")
+  if (localStorage[pageKey + "_guessGrid_inner"]) {
+    guessGrid.innerHTML = localStorage.getItem(pageKey + "_guessGrid_inner")
     } else {
     guessGrid = document.querySelector("[data-guess-grid]")
-    localStorage.setItem("guessGrid_inner", guessGrid.innerHTML)
+    localStorage.setItem(pageKey + "_guessGrid_inner", guessGrid.innerHTML)
   }
+  if (localStorage[pageKey + "_results"]) {
+    results = localStorage.getItem(pageKey + "_results")
+    } else {
+    localStorage.setItem(pageKey + "_results", results)
+  }
+  if (localStorage[pageKey + "_wonGame"]) {
+    wonGame = localStorage.getItem(pageKey + "_wonGame")
+  } else {
+    localStorage.setItem(pageKey + "_wonGame", wonGame)
+  } 
 }
 
 startInteraction()
+
+if (wonGame === "True") {
+  stopInteraction()
+  showWinAlert(5000)
+}
 
 function startInteraction() {
   document.addEventListener("click", handleMouseClick)
@@ -13130,21 +13149,23 @@ function flipTile(tile, index, array, guess) {
       if (targetWord[index] === letter) {
         tile.dataset.state = "correct"
         key.classList.add("correct")
-        resultsArray.push("🟩")
+        results = results + "🟩"
       } else if (withoutGreen.includes(letter)) {
         withoutGreen = withoutGreen.replace(letter, '')
         tile.dataset.state = "wrong-location"
         key.classList.add("wrong-location")
-        resultsArray.push("🟨")
+        results = results + "🟨"
       } else {
         tile.dataset.state = "wrong"
         key.classList.add("wrong")
-        resultsArray.push("⬛️")
+        results = results + "⬛️"
       }
 
       if (index === array.length - 1) {
         withoutGreen = targetWord
-        resultsArray.push("\r\n")
+        results = results + "\r\n"
+        localStorage.setItem(pageKey + "_guessGrid_inner", guessGrid.innerHTML)
+        localStorage.setItem(pageKey + "_results", results)
         tile.addEventListener(
           "transitionend",
           () => {
@@ -13179,19 +13200,17 @@ function showAlert(message, duration = 500) {
 }
 
 function showWinAlert(message, duration = 7500) {
-  message = " You win! \r\n\r\n" + resultsArray.join("") + "\r\n\"" + targetQuote + "\""
+  message = "\r\n" + targetWord.toUpperCase() + "\r\n\r\n" + results + "\r\n\"" + targetQuote + "\""
   const alert = document.createElement("div")
+  const button = document.createElement("span")
   alert.textContent = message
   alert.classList.add("win-alert")
-  alertContainer.prepend(alert)
+  button.classList.add("closebtn")
+  button.textContent = "x"
+  button.onclick = function () {alert.classList.add("hide")}
+  alert.prepend(button)
+  winAlertContainer.prepend(alert)
   if (duration == null) return
-
-  setTimeout(() => {
-    alert.classList.add("hide")
-    alert.addEventListener("transitionend", () => {
-      alert.remove()
-    })
-  }, duration)
 }
 
 function shakeTiles(tiles) {
@@ -13212,6 +13231,7 @@ function checkWinLose(guess, tiles) {
     showWinAlert(5000)
     danceTiles(tiles)
     stopInteraction()
+    localStorage.setItem(pageKey + "_wonGame", "True")
     return
   }
 

@@ -213,6 +213,7 @@ body {
   position: fixed;
   top: 10vh;
   left: 50vw;
+  transform: translateX(-50%);
   z-index: 1;
   display: flex;
   flex-direction: column;
@@ -220,14 +221,13 @@ body {
 }
 
 .win-alert {
-  pointer-events: none;
   background-color: hsl(204, 7%, 85%);
-  padding: 5em;
+  padding: 1em;
   border-radius: .25em;
   opacity: 1;
   text-align: center;
+  line-height: 1.25em;
   white-space: pre;
-  transition: opacity 500ms ease-in-out;
   margin-bottom: .5em;
 }
 
@@ -237,4 +237,20 @@ body {
 
 .win-alert.hide {
   opacity: 0;
+}
+
+
+.closebtn {
+  margin-left: 15px;
+  text-align: right;
+  transform: translateY(-50%);
+  color: white;
+  font-weight: bold;
+  float: right;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.closebtn:hover {
+  color: black;
 }
