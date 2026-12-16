@@ -12992,7 +12992,7 @@ const targetWords = [
 const targetQuotes = [
   "Don't smoke cigars",
   "Try to rebut me",
-  "Sissy isn't a nice word",
+  "Sissy another name for sister",
   "Humph! I'm upset",
 ]
 
@@ -13002,7 +13002,6 @@ const FLIP_ANIMATION_DURATION = 500
 const DANCE_ANIMATION_DURATION = 500
 const keyboard = document.querySelector("[data-keyboard]")
 const alertContainer = document.querySelector("[data-alert-container]")
-const guessGrid = document.querySelector("[data-guess-grid]")
 const offsetFromDate = new Date(2026, 11, 13)
 const msOffset = Date.now() - offsetFromDate
 const dayOffset = msOffset / 1000 / 60 / 60 / 24
@@ -13010,6 +13009,18 @@ const wordIndex = Math.floor(dayOffset)
 const targetQuote = targetQuotes[wordIndex]
 const targetWord = targetWords[wordIndex]
 var withoutGreen = targetWord
+var resultsArray = []
+var guessGrid = document.querySelector("[data-guess-grid]")
+
+
+if (typeof(Storage) !== "undefined") {
+  if (localStorage.guessGrid_default) {
+    guessGrid.innerHTML = localStorage.getItem("guessGrid_default")
+    } else {
+    guessGrid = document.querySelector("[data-guess-grid]")
+    localStorage.setItem("guessGrid_inner", guessGrid.innerHTML)
+  }
+}
 
 startInteraction()
 
@@ -13119,17 +13130,21 @@ function flipTile(tile, index, array, guess) {
       if (targetWord[index] === letter) {
         tile.dataset.state = "correct"
         key.classList.add("correct")
+        resultsArray.push("🟩")
       } else if (withoutGreen.includes(letter)) {
         withoutGreen = withoutGreen.replace(letter, '')
         tile.dataset.state = "wrong-location"
         key.classList.add("wrong-location")
+        resultsArray.push("🟨")
       } else {
         tile.dataset.state = "wrong"
         key.classList.add("wrong")
+        resultsArray.push("⬛️")
       }
 
       if (index === array.length - 1) {
         withoutGreen = targetWord
+        resultsArray.push("\r\n")
         tile.addEventListener(
           "transitionend",
           () => {
@@ -13148,10 +13163,26 @@ function getActiveTiles() {
   return guessGrid.querySelectorAll('[data-state="active"]')
 }
 
-function showAlert(message, duration = 7500) {
+function showAlert(message, duration = 500) {
   const alert = document.createElement("div")
   alert.textContent = message
   alert.classList.add("alert")
+  alertContainer.prepend(alert)
+  if (duration == null) return
+
+  setTimeout(() => {
+    alert.classList.add("hide")
+    alert.addEventListener("transitionend", () => {
+      alert.remove()
+    })
+  }, duration)
+}
+
+function showWinAlert(message, duration = 7500) {
+  message = " You win! \r\n\r\n" + resultsArray.join("") + "\r\n\"" + targetQuote + "\""
+  const alert = document.createElement("div")
+  alert.textContent = message
+  alert.classList.add("win-alert")
   alertContainer.prepend(alert)
   if (duration == null) return
 
@@ -13178,7 +13209,7 @@ function shakeTiles(tiles) {
 
 function checkWinLose(guess, tiles) {
   if (guess === targetWord) {
-    showAlert(targetQuote, 5000)
+    showWinAlert(5000)
     danceTiles(tiles)
     stopInteraction()
     return
