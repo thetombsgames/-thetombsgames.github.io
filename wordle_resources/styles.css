@@ -1,12 +1,8 @@
-*, *::after, *::before {
-  box-sizing: border-box;
-  font-family: Optima;
-}
+
 
 body {
   display: flex;
   flex-direction: column;
-  min-height: 100vh;
   margin: 0;
   padding: 0em;
   font-size: clamp(.5rem, 2.25vmin, 1.5rem);
@@ -15,7 +11,7 @@ body {
 .keyboard {
   display: grid;
   grid-template-columns: repeat(20, minmax(auto, 1.25em));
-  grid-auto-rows: 3.5em;
+  grid-auto-rows: 4.5em;
   gap: .35em;
   justify-content: center;
 }
@@ -41,7 +37,6 @@ body {
 
 .key.large {
   grid-column: span 3;
-  font-size: .75em;
 }
 
 .key > svg {
