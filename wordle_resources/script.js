@@ -13206,7 +13206,7 @@ function showWinAlert(message, duration = 7500) {
   alert.textContent = message
   alert.classList.add("win-alert")
   button.classList.add("closebtn")
-  button.textContent = "x"
+  button.textContent = String.fromCharCode(215)
   button.onclick = function () {alert.classList.add("hide")}
   alert.prepend(button)
   winAlertContainer.prepend(alert)

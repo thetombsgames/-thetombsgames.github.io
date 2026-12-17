@@ -1,6 +1,6 @@
 *, *::after, *::before {
   box-sizing: border-box;
-  font-family: Arial;
+  font-family: Optima;
 }
 
 body {
@@ -15,26 +15,24 @@ body {
 .keyboard {
   display: grid;
   grid-template-columns: repeat(20, minmax(auto, 1.25em));
-  grid-auto-rows: 3em;
-  gap: .25em;
+  grid-auto-rows: 3.5em;
+  gap: .35em;
   justify-content: center;
 }
 
 .key {
   font-size: inherit;
+  font-weight: bold;
+  font-family: "Optima";
   grid-column: span 2;
   border: none;
   padding: 0;
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: hsl(
-    var(--hue, 200),
-    var(--saturation, 1%),
-    calc(var(--lightness-offset, 0%) + var(--lightness, 51%))
-  );
-  color: white;
-  fill: white;
+  background-color: #d3d5d9;
+  color: black;
+  fill: black;
   text-transform: uppercase;
   border-radius: .25em;
   cursor: pointer;
@@ -43,6 +41,7 @@ body {
 
 .key.large {
   grid-column: span 3;
+  font-size: .75em;
 }
 
 .key > svg {
@@ -84,7 +83,7 @@ body {
 .tile {
   font-size: 2em;
   color: black;
-  border: .05em solid hsl(240, 2%, 23%);
+  border: .075em solid #d4d6da;
   text-transform: uppercase;
   font-weight: bold;
   display: flex;
@@ -99,21 +98,21 @@ body {
 }
 
 .tile[data-state="wrong"] {
-  color: #F5F3ED;
+  color: #ffffff;
   border: none;
-  background-color: hsl(240, 2%, 23%);
+  background-color: #737678;
 }
 
 .tile[data-state="wrong-location"] {
   color: #F5F3ED;
   border: none;
-  background-color: hsl(49, 51%, 47%);
+  background-color: #c7b358;
 }
 
 .tile[data-state="correct"] {
   color: #F5F3ED;
   border: none;
-  background-color: hsl(115, 29%, 43%);
+  background-color: #6baa64;
 }
 
 .tile.shake {
@@ -223,6 +222,7 @@ body {
 .win-alert {
   background-color: hsl(204, 7%, 85%);
   padding: 1em;
+  font-family: "Optima";
   border-radius: .25em;
   opacity: 1;
   text-align: center;
