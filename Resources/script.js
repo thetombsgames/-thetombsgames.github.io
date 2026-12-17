@@ -69,7 +69,7 @@ $(document).ready(function(){
       name: "Oathbringer"
     },
     {
-      word: "\"Good men don't become legends,\" he said quietly.<br>\"Good men don't need to become legends.\" She opened her eyes, looking up at him. \"They just do what's right anyway.\"",
+      word: "'Good men don't become legends,' he said quietly.<br>'Good men don't need to become legends.' She opened her eyes, looking up at him. 'They just do what's right anyway.'",
       name: "The Well of Ascension"
     },
     {
@@ -77,7 +77,7 @@ $(document).ready(function(){
       name: "The Hero of Ages"
     },
     {
-      word: "“Why hasn't anyone killed him yet?”<br>“Dumb luck,” Wit said. “In that I’m lucky you’re all so dumb.”",
+      word: "'Why hasn't anyone killed him yet?'<br>'Dumb luck,' Wit said. 'In that I’m lucky you’re all so dumb.'",
       name: "Words of Radiance"
     },
     {
@@ -85,11 +85,11 @@ $(document).ready(function(){
       name: "The Final Empire"
     },
     {
-      word: "The question,’ she replied, ‘is not whether you will love, hurt, dream, and die. It is what you will love, why you will hurt, when you will dream, and how you will die. This is your choice. You cannot pick the destination, only the path.",
+      word: "'The question,’ she replied, ‘is not whether you will love, hurt, dream, and die. It is what you will love, why you will hurt, when you will dream, and how you will die. This is your choice. You cannot pick the destination, only the path.'",
       name: "Oathbringer"
     },
     {
-      word: "“Ah, the outdoors,\" Shallan said. \"I visited that mythical place once.”",
+      word: "'Ah, the outdoors,' Shallan said. 'I visited that mythical place once.'",
       name: "The Way of Kings"
     },
     {
@@ -97,7 +97,7 @@ $(document).ready(function(){
       name: "The Well of Ascension"
     },
     {
-      word: "“It will,” Wit said, “but then it will get better. Then it will get worse again. Then better. This is life, and I will not lie by saying every day will be sunshine. But there will be sunshine again, and that is a very different thing to say. That is truth. I promise you, Kaladin: You will be warm again.”",
+      word: "'It will,' Wit said, 'but then it will get better. Then it will get worse again. Then better. This is life, and I will not lie by saying every day will be sunshine. But there will be sunshine again, and that is a very different thing to say. That is truth. I promise you, Kaladin: You will be warm again.'",
       name: "Rhythm of War"
     },
     {
@@ -105,7 +105,7 @@ $(document).ready(function(){
       name: "The Well of Ascension"
     },
     {
-      word: "“The only time you seem honest is when you’re insulting someone!”<br>“The only honest things I can say to you are insults.”",
+      word: "'The only time you seem honest is when you’re insulting someone!'<br>'The only honest things I can say to you are insults.'",
       name: "Words of Radiance"
     },
     {
@@ -125,7 +125,7 @@ $(document).ready(function(){
       name: "The Way of Kings"
     },
     {
-      word: "“I ain't grouchy,” Teft snapped. “I just have a low threshold for stupidity.”",
+      word: "'I ain't grouchy,' Teft snapped. 'I just have a low threshold for stupidity.'",
       name: "Words of Radiance"
     },
     {
@@ -141,7 +141,7 @@ $(document).ready(function(){
       name: "Forest of Secrets"
     },
     {
-      word: "\"And Jaypaw-well, Jaypaw can heal cats.\"<br>\"Thanks a bunch.\" muttered Jaypaw.",
+      word: "'And Jaypaw-well, Jaypaw can heal cats.'<br>'Thanks a bunch.' muttered Jaypaw.",
       name: "Outcast"
     },
     {
@@ -149,7 +149,7 @@ $(document).ready(function(){
       name: "Night Whispers"
     },
     {
-      word: "Bumblestripe: “I think we showed them.”<br>Hazeltail: “Showed them what? How much blood can be spilled in a pointless battle?\"",
+      word: "Bumblestripe: 'I think we showed them.'<br>Hazeltail: 'Showed them what? How much blood can be spilled in a pointless battle?'",
       name: "Night Whispers"
     },
     {
@@ -193,7 +193,7 @@ $(document).ready(function(){
       name: "The Name of the Wind"
     },
     {
-      word: "“Are you hurt?\"<br>\"Absolutely,\" I said. \"Especially in my everywhere.”",
+      word: "'Are you hurt?'<br>'Absolutely,' I said. 'Especially in my everywhere.'",
       name: "The Name of the Wind"
     },
     {
@@ -201,7 +201,7 @@ $(document).ready(function(){
       name: "The Name of the Wind"
     },
     {
-      word: "It wasn't even a good note. \"If you are reading this I am probably dead.\" What sort of a note is that?",
+      word: "It wasn't even a good note. 'If you are reading this I am probably dead.' What sort of a note is that?",
       name: "The Name of the Wind"
     },
     {
@@ -241,7 +241,7 @@ $(document).ready(function(){
       name: "The Wise Man's Fear"
     },
     {
-      word: "“How about this?\" Simmon asked me. \"Which is worse, stealing a pie or killing Ambrose?\"<br>I gave it a moment's hard thought. \"A meat pie, or a fruit pie?”",
+      word: "'How about this?' Simmon asked me. 'Which is worse, stealing a pie or killing Ambrose?'<br>I gave it a moment's hard thought. 'A meat pie, or a fruit pie?'",
       name: "The Wise Man's Fear"
     },
     {
@@ -249,7 +249,7 @@ $(document).ready(function(){
       name: "The Wise Man's Fear"
     },
     {
-      word: "“It’s not over if you’re still here,” Chronicler said. “It’s not a tragedy if you’re still alive.”",
+      word: "'It’s not over if you’re still here,' Chronicler said. 'It’s not a tragedy if you’re still alive.'",
       name: "The Wise Man's Fear"
     },
     {
@@ -287,7 +287,7 @@ $(document).ready(function(){
     {
       word: "When someone tells you a piece of their life, they’re giving you a gift, not granting you your due.",
       name: "The Wise Man's Fear"
-    }
+    },
 
   ];
   

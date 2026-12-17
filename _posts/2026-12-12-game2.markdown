@@ -4,4 +4,6 @@ tags: Wordle
 date: 2026-12-12 12:00:00 -0500
 ---
 
+<div class="page-date" page-date> {{ page.date}} </div>
 {%include game.html%}
+

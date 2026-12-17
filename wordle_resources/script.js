@@ -13003,11 +13003,15 @@ const DANCE_ANIMATION_DURATION = 500
 const keyboard = document.querySelector("[data-keyboard]")
 const alertContainer = document.querySelector("[data-alert-container]")
 const winAlertContainer = document.querySelector("[win-alert-container]")
-const offsetFromDate = new Date(2026, 11, 14)
-const pageURL = new URL(document.URL)
-const pageKey = pageURL.pathname
+const offsetFromDate = new Date(2026, 11, 10)
 
-const msOffset = Date.now() - offsetFromDate
+const pageDateStr = document.querySelector("[page-date]").textContent.split(" ")[1]
+const pageKey = pageDateStr
+
+const pageDateSplit = pageDateStr.split("-")
+const pageDate = new Date(parseInt(pageDateSplit[0], 10), parseInt(pageDateSplit[1], 10)-1, parseInt(pageDateSplit[2], 10))
+
+const msOffset = pageDate - offsetFromDate
 const dayOffset = msOffset / 1000 / 60 / 60 / 24
 const wordIndex = Math.floor(dayOffset)
 const targetQuote = targetQuotes[wordIndex]
@@ -13021,22 +13025,31 @@ if (typeof(Storage) !== "undefined") {
   if (localStorage[pageKey + "_guessGrid_inner"]) {
     guessGrid.innerHTML = localStorage.getItem(pageKey + "_guessGrid_inner")
     } else {
-    guessGrid = document.querySelector("[data-guess-grid]")
     localStorage.setItem(pageKey + "_guessGrid_inner", guessGrid.innerHTML)
   }
+
+  if (localStorage[pageKey + "_keyboard_inner"]) {
+    keyboard.innerHTML = localStorage.getItem(pageKey + "_keyboard_inner")
+    } else {
+    localStorage.setItem(pageKey + "_keyboard_inner", keyboard.innerHTML)
+  }
+
   if (localStorage[pageKey + "_results"]) {
     results = localStorage.getItem(pageKey + "_results")
     } else {
     localStorage.setItem(pageKey + "_results", results)
   }
+
   if (localStorage[pageKey + "_wonGame"]) {
     wonGame = localStorage.getItem(pageKey + "_wonGame")
   } else {
     localStorage.setItem(pageKey + "_wonGame", wonGame)
   } 
+
 }
 
 startInteraction()
+showAlert(targetWord, 5000)
 
 if (wonGame === "True") {
   stopInteraction()
@@ -13166,6 +13179,8 @@ function flipTile(tile, index, array, guess) {
         results = results + "\r\n"
         localStorage.setItem(pageKey + "_guessGrid_inner", guessGrid.innerHTML)
         localStorage.setItem(pageKey + "_results", results)
+        localStorage.setItem(pageKey + "_keyboard_inner", keyboard.innerHTML)
+
         tile.addEventListener(
           "transitionend",
           () => {
@@ -13201,17 +13216,28 @@ function showAlert(message, duration = 500) {
 
 function showWinAlert(message, duration = 7500) {
   showAlert("Amazing!")
-  message = "\r\n" + "Solution: " + targetWord.toUpperCase() + "\r\n\r\n\"" + targetQuote + "\""
   const alert = document.createElement("div")
   alert.classList.add("win-alert")
 
-  const button = document.createElement("span")
-  button.classList.add("closebtn")
-  button.textContent = String.fromCharCode(215)
-  button.onclick = function () {
+  const closeButton = document.createElement("span")
+  closeButton.classList.add("closebtn")
+  closeButton.textContent = String.fromCharCode(215)
+  closeButton.onclick = function () {
     alert.classList.add("hide")
     keyboard.classList.remove("hide")
     guessGrid.classList.remove("hide")
+  }
+
+  const shareButton = document.createElement("div")
+  shareButton.classList.add("share-button")
+  shareButton.textContent = "Share Results"
+  const shareData = {
+    title: "Mary Good Books Daily Wordle",
+    text: results + "/r/n" + "Guess the word at",
+    url: "https://thetombsgames.github.io/-thetombsgames.github.io/",
+  };
+  shareButton.onclick = function () {
+    navigator.share(shareData)
   }
 
   const solution = document.createElement("div")
@@ -13222,9 +13248,10 @@ function showWinAlert(message, duration = 7500) {
   quote.classList.add("quote")
   quote.textContent = "\"" + targetQuote + "\""
 
+  alert.prepend(shareButton)
   alert.prepend(quote)
   alert.prepend(solution)
-  alert.prepend(button)
+  alert.prepend(closeButton)
   winAlertContainer.prepend(alert)
   keyboard.classList.add("hide")
   guessGrid.classList.add("hide")

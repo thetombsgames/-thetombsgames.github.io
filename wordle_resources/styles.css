@@ -9,6 +9,10 @@ body {
   /* font-size: clamp(.5rem, 2.25vmin, 1.5rem); */
 }
 
+.page-date {
+  display: none;
+}
+
 .keyboard {
   touch-action: manipulation;
   display: grid;
@@ -62,15 +66,13 @@ body {
 }
 
 .key.wrong-location {
-  --hue: 49;
-  --saturation: 51%;
-  --lightness: 47%;
+  color: #F5F3ED;
+  background-color: #c7b358;
 }
 
 .key.correct {
-  --hue: 115;
-  --saturation: 29%;
-  --lightness: 43%;
+  color: #F5F3ED;
+  background-color: #6baa64;
 }
 
 .guess-grid {
@@ -114,14 +116,14 @@ body {
 }
 
 .tile[data-state="wrong-location"] {
-  color: #F5F3ED;
   border: none;
+  color: #F5F3ED;
   background-color: #c7b358;
 }
 
 .tile[data-state="correct"] {
-  color: #F5F3ED;
   border: none;
+  color: #F5F3ED;
   background-color: #6baa64;
 }
 
@@ -189,16 +191,17 @@ body {
   }
 }
 
+.alert-containers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .alert-container {
   touch-action: manipulation;
   position: fixed;
   top: 10vh;
-  left: 50vw;
-  transform: translateX(-50%);
   z-index: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
 }
 
 .alert {
@@ -222,8 +225,6 @@ body {
 .win-alert-container {
   position: fixed;
   top: 25vh;
-  left: 50vw;
-  transform: translate(-54%, 0%);
   z-index: 1;
   display: flex;
   flex-direction: column;
@@ -267,6 +268,22 @@ body {
 }
 
 .closebtn:hover {
+  color: black;
+}
+
+.share-button {
+  margin-left: 0px;
+  font-size: 2vh;
+  text-align: right;
+  transform: translate(-20%,-25%);
+  color: gray;
+  font-weight: bold;
+  float: right;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.share-button:hover {
   color: black;
 }
 

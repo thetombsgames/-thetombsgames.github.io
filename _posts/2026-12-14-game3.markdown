@@ -1,7 +1,0 @@
----
-layout: default
-tags: Wordle
-date: 2026-12-14 12:00:00 -0500
----
-
-{%include game.html%}
