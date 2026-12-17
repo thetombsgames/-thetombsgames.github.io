@@ -3,15 +3,19 @@
 body {
   display: flex;
   flex-direction: column;
-  margin: 0;
+  margin: 0em;
   padding: 0em;
   font-size: clamp(.5rem, 2.25vmin, 1.5rem);
 }
 
+wrapper {
+  margin: 0em;
+}
+
 .keyboard {
   display: grid;
-  grid-template-columns: repeat(20, minmax(auto, 1.25em));
-  grid-auto-rows: 4.5em;
+  grid-template-columns: repeat(20, minmax(auto, 5.25em));
+  grid-auto-rows: 6em;
   gap: .35em;
   justify-content: center;
 }
@@ -68,17 +72,18 @@ body {
   display: grid;
   justify-content: center;
   align-content: center;
-  flex-grow: 5;
-  grid-template-columns: repeat(5, 5.5em);
-  grid-template-rows: repeat(6, 5.5em);
-  gap: .25em;
+  padding: 0em;
+  flex-grow: 0;
+  grid-template-columns: repeat(5, 7.5em);
+  grid-template-rows: repeat(6, 7.5em);
+  gap: .35em;
   margin-bottom: .5em;
 }
 
 .tile {
   font-size: 2em;
   color: black;
-  border: .075em solid #d4d6da;
+  border: .1em solid #d4d6da;
   text-transform: uppercase;
   font-weight: bold;
   display: flex;
