@@ -13200,16 +13200,34 @@ function showAlert(message, duration = 500) {
 }
 
 function showWinAlert(message, duration = 7500) {
-  message = "\r\n" + targetWord.toUpperCase() + "\r\n\r\n" + results + "\r\n\"" + targetQuote + "\""
+  showAlert("Amazing!")
+  message = "\r\n" + "Solution: " + targetWord.toUpperCase() + "\r\n\r\n\"" + targetQuote + "\""
   const alert = document.createElement("div")
-  const button = document.createElement("span")
-  alert.textContent = message
   alert.classList.add("win-alert")
+
+  const button = document.createElement("span")
   button.classList.add("closebtn")
   button.textContent = String.fromCharCode(215)
-  button.onclick = function () {alert.classList.add("hide")}
+  button.onclick = function () {
+    alert.classList.add("hide")
+    keyboard.classList.remove("hide")
+    guessGrid.classList.remove("hide")
+  }
+
+  const solution = document.createElement("div")
+  solution.classList.add("solution")
+  solution.textContent = "Solution: " + targetWord.toUpperCase()
+
+  const quote = document.createElement("div")
+  quote.classList.add("quote")
+  quote.textContent = "\"" + targetQuote + "\""
+
+  alert.prepend(quote)
+  alert.prepend(solution)
   alert.prepend(button)
   winAlertContainer.prepend(alert)
+  keyboard.classList.add("hide")
+  guessGrid.classList.add("hide")
   if (duration == null) return
 }
 
