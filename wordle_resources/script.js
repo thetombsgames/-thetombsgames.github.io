@@ -12991,7 +12991,7 @@ const targetWords = [
 ]
 const targetQuotes = [
   "Don't smoke cigars",
-  "Try to rebut me",
+  "Try to rebut me this is a very long quote what happens if it's super duper uber long? Will it run off the page if its too long? I don't know but we need to find out so we type out this very long thing as a test. Just to see if it becomes super long.Also, REBUT. Rebut. All the ReBuTs.",
   "Sissy another name for sister",
   "Humph! I'm upset",
 ]
@@ -13049,7 +13049,6 @@ if (typeof(Storage) !== "undefined") {
 }
 
 startInteraction()
-showAlert(targetWord, 5000)
 
 if (wonGame === "True") {
   stopInteraction()
@@ -13171,7 +13170,7 @@ function flipTile(tile, index, array, guess) {
       } else {
         tile.dataset.state = "wrong"
         key.classList.add("wrong")
-        results = results + "⬛️"
+        results = results + "⬜" 
       }
 
       if (index === array.length - 1) {
@@ -13232,21 +13231,49 @@ function showWinAlert(message, duration = 7500) {
   shareButton.classList.add("share-button")
   shareButton.textContent = "Share Results"
   const shareData = {
-    title: "Mary Good Books Daily Wordle",
-    text: results + "/r/n" + "Guess the word at",
-    url: "https://thetombsgames.github.io/-thetombsgames.github.io/",
+    text: "Mary Good Books Daily Wordle" + "\r\n\r\n" + results + "\r\n" + "Guess the word at: " + "\r\n" + document.URL,
   };
   shareButton.onclick = function () {
     navigator.share(shareData)
   }
 
   const solution = document.createElement("div")
-  solution.classList.add("solution")
-  solution.textContent = "Solution: " + targetWord.toUpperCase()
 
-  const quote = document.createElement("div")
+  const solutionKeyWord = document.createElement("span")
+  solutionKeyWord.classList.add("solution-key-word")
+  solutionKeyWord.textContent = targetWord.toUpperCase()
+
+  const solutionBeginning = document.createElement("span")
+  solutionBeginning.textContent = "Solution: "
+
+  solution.prepend(solutionKeyWord)
+  solution.classList.add("solution")
+
+  const quote = document.createElement("p")
+
+  const regex = new RegExp(targetWord, "gi")
+  const splitQuote = targetQuote.split(regex)
+  const foundWord = Array.from(targetQuote.matchAll(regex))
+  const quotePara1 = document.createElement("span")
+  quotePara1.textContent = "\""
+  quote.prepend(quotePara1)
+  for (let i = splitQuote.length; i > 0; i--) {
+    const quotePara = document.createElement("span")
+    quotePara.textContent = splitQuote[i]
+    quotePara.classList.add("quote")
+    quote.prepend(quotePara)
+    const quoteSpan = document.createElement("span")
+    quoteSpan.classList.add("quote-key-word")
+    quoteSpan.textContent = foundWord[i-1]
+    quote.prepend(quoteSpan)
+  }
+  const quotePara = document.createElement("span")
+  quotePara.textContent = splitQuote[0]
   quote.classList.add("quote")
-  quote.textContent = "\"" + targetQuote + "\""
+  quote.prepend(quotePara)
+  const quotePara2 = document.createElement("span")
+  quotePara2.textContent = "\""
+  quote.prepend(quotePara2)
 
   alert.prepend(shareButton)
   alert.prepend(quote)
