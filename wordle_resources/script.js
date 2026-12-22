@@ -12972,30 +12972,414 @@ const dictionary = [
   "rural",
   "shave",
 ]
-const targetWords = [
-  "cigar",
-  "rebut",
-  "sissy",
-  "humph",
-  "awake",
-  "blush",
-  "focal",
-  "evade",
-  "naval",
-  "serve",
-  "heath",
-  "dwarf",
-  "model",
-  "karma",
-  "stink",
+const wordles = [
+    {
+      word: "death",
+      quote: "The death is my life, the strength becomes my weakness, the journey has ended.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "stone",
+      quote: "Once saw a spindly man carrying a stone larger than his head upon his back, the passage went...Many give way before him, but so few are willing to step in and help carry the stone.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "carry",
+      quote: "Once saw a spindly man carrying a stone larger than his head upon his back, the passage went...Many give way before him, but so few are willing to step in and help carry the stone.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "prize",
+      quote: "Sometimes the prize is not worth the costs. The means by which we achieve victory are as important as the victory itself.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "child",
+      quote: "A man’s emotions are what define him, and control is the hallmark of true strength. To lack feeling is to be dead, but to act on every feeling is to be a child.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "start",
+      quote: "Somebody has to start. Somebody has to step forward and do what is right, because it is right.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "crack",
+      quote: "Expectations were like fine pottery. The harder you held them, the more likely they were to crack.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "story",
+      quote: "A story doesn't live until it is imagined in someone's mind.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "stray",
+      quote: "'Brightness...I believe you stray into sarcasm.'<br>'Funny. I thought I'd run straight into it, screaming at the top of my lungs.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "worth",
+      quote: "'What is a man’s life worth?' Dalinar asked softly.<br>'The slavemasters say one is worth about two emerald broams,' Kaladin said, frowning.<br>'And what do you say?'<br>'A life is priceless,' he said immediately, quoting his father.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "guilt",
+      quote: "Overcome your guilt. Care, but not too much. Take responsibility, but don't blame yourself. Protect, save, help- but know when to give up. They're precarious ledges to walk. How do I do it?",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "offer",
+      quote: "An excuse is what you make after the deed is done, while a justification is what you offer before.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "those",
+      quote: "'There are two kinds of people in this world, son. Those who save lives, and those who take lives.'<br>'And what of those who protect and defend? Those who save lives by taking lives?'<br>'That's like trying to stop a storm by blowing harder. Ridiculous. You can't protect by killing.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "store",
+      quote: "Books can store information better than we can--what we do that books cannot is interpret. So if one is not going to draw conclusions, then one might as well just leave the information in the texts.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "FALSE",
+      quote: "In the end, I must proclaim that no good can be achieved of false means. For the substance of our existence is not in the achievement, but in the method.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "honor",
+      quote: "Honor is dead. But I'll see what I can do.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "block",
+      quote: "Do not let your assumptions about a culture block your ability to perceive the individual, or you will fail.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "claim",
+      quote: "'You sent him to the sky to die, assassin,' Kaladin said, Stormlight puffing from his lips, 'but the sky and the winds are mine. I claim them, as I now claim your life.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "where",
+      quote: "Words are where most change begins.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "crazy",
+      quote: "'I don't talk to myself because I'm crazy.'<br>'No?'<br>'I do it because I'm awesome.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "glory",
+      quote: "Onward, then! To glory and some such nonsense.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "blind",
+      quote: "Two blind men waited at the end of an era, contemplating beauty.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "chasm",
+      quote: "'How . . .' Dalinar said. 'You fell into a chasm!'<br>'I fell face-first, sir,' Kaladin said, 'and fortunately, I’m particularly hard-headed.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "belch",
+      quote: "I’m so storming pure I practically belch rainbows.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "teeth",
+      quote: "'What do you know?'<br>'Almost everything. That almost part can be a real kick in the teeth sometimes.'<br>'What do you want, then?'<br>'What I can’t have.' Wit turned to him, eyes solemn. 'Same as everyone else, Kaladin Stormblessed.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "abuse",
+      quote: "The world isn't fair? What a huge revelation! Some people in power abuse those they have power over? Amazing! When did this start happening?",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "peppy",
+      quote: "'When did you get so peppy?' she shouted.<br>'Ever since I assumed I was dead, then I suddenly wasn't.'<br>'Then remind me to try to kill you once in a while,' she snapped. 'If I succeed, it will make me feel better, and if I fail, it will make you feel better. Everyone wins!'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "found",
+      quote: "But if we stop, if we accept the person we are when we fall, the journey ends. That failure becomes our destination. To love the journey is to accept no such end. I have found, through painful experience, that the most important step a person can take is always the next one.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "exist",
+      quote: "I’m certain some will feel threatened by this record. Some few may feel liberated. Most will simply feel that it should not exist. I needed to write it anyway.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "dream",
+      quote: "The question,’ she replied, ‘is not whether you will love, hurt, dream, and die. It is what you will love, why you will hurt, when you will DREAM, and how you will die. This is your choice. You cannot pick the destination, only the path.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "forge",
+      quote: "'Ten spears go to battle,' he whispered, 'and nine shatter. Did the war FORGE the one that remained? No, Amaran. All the war did was identify the spear that would not break.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "began",
+      quote: "'Yes, I began my journey alone, and I ended it alone. But that does not mean that I walked alone.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "trust",
+      quote: "You tried to help the people of the market. You mostly failed. This is life. The longer you live, the more you fail. Failure is the mark of a life well lived. In turn, the only way to live without failure is to be of no use to anyone. Trust me, I've practiced",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "trick",
+      quote: "The trick to happiness wasn’t in freezing every momentary pleasure and clinging to each one, but in ensuring one’s life would produce many future moments to anticipate.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "again",
+      quote: "'I did kill the people of Rathalas,' Dalinar shouted. 'You might have been there, but I made the choice. I decided!' He stilled. 'I killed her. It hurts so much, but I did it. I accept that. You cannot have her. You cannot take her from me again.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "light",
+      quote: "Something stirred inside of Dalinar. A warmth that he had known once before. A warm, calming light.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "least",
+      quote: "Aim for the sun. That way if you miss, at least your arrow will fall far away, and the person it kills will likely be someone you don’t know.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "right",
+      quote: "But merely being tradition does not make something worthy, Kadash. We can't just assume that because something is old it is right.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "wrong",
+      quote: "Love wasn’t about being right or wrong, but about standing up and helping when your partner’s back was bowed.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "truth",
+      quote: "In my painful experience, the truth may be simple, but it is rarely easy.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "every",
+      quote: "Plan every battle as if you will inevitably retreat, but fight every battle like there is no backing down.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "worse",
+      quote: "'It will,' Wit said, 'but then it will get better. Then it will get worse again. Then better. This is life, and I will not lie by saying every day will be sunshine. But there will be sunshine again, and that is a very different thing to say. That is truth. I promise you, Kaladin: You will be warm again.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "speed",
+      quote: "Some people charged toward the goal, running for all they had. Others stumbled. But it wasn't the speed that mattered. It was the direction they were going.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "worst",
+      quote: "Kaladin’s anxiety began to subside, and he pushed through the worst of the darkness. He always emerged on the other side. Why was that so difficult to remember while in the middle of it?",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "bleed",
+      quote: "Heroism is a myth you tell idealistic young people—specifically when you want them to go bleed for you.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "smile",
+      quote: "You don't have to smile. You don't have to talk. But if you're going to be miserable, you might as well do it with friends.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "spoil",
+      quote: "DON'T SPOIL STORIES!",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "alive",
+      quote: "I know how you feel. Dark, like there's never been light in the world. Like everything in you is a void, and you wish you could just feel something. Anything. Pain would at least tell you you're alive. Instead you feel nothing. And you wonder, how can a man breathe, but already be dead?",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "gross",
+      quote: "Aladar's axehounds had puppies. I had no idea how much I needed to see puppies until I flew by them this morning. They are the grossest things on the planet, Kaladin. They're somehow so gross that they're cute. So cute I could have died! Except I can't, because I'm an eternal sliver of God himself, and we have standards about things like that.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "heart",
+      quote: "'We need both heart and mind,' Lirin said. 'The heart might provide the purpose, but the head provides the method, the path. Passion is nothing without a plan. Wanting something doesn't make it happen.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "stood",
+      quote: "An oath could be broken, but a promise? A promise stood as long as you were still trying. A promise understood that sometimes your best wasn’t enough",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "fault",
+      quote: "How convenient to believe that people are poor because they didn’t care enough about being rich. That they just didn’t pray hard enough. So convenient to make suffering their own fault, rather than life being unfair and birth mattering more than aptitude.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "birth",
+      quote: "How convenient to believe that people are poor because they didn’t care enough about being rich. That they just didn’t pray hard enough. So convenient to make suffering their own fault, rather than life being unfair and birth mattering more than aptitude.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "dress",
+      quote: "'You are normal,' Drehy said. 'Or rather, nobody is normal. Normal doesn’t exist. So if we slavishly try to dress ourselves to imitate it, all we’re really doing is becoming a different kind of abnormal—a miserable kind.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "vital",
+      quote: "A virtue is something that is valuable even if it gives you nothing. A virtue persists without payment or compensation. Positive thinking is great. Vital. Useful. But it has to remain so even if it gets you nothing.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "first",
+      quote: "You know what first drew me to you, Kaladin?' Wit asked. 'You did one of the most difficult things a man can do: you gave yourself a second chance.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "trite",
+      quote: "The thing is, the deepest truths always sound a little trite. Because we all know them, and feel foolish being reminded.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "serve",
+      quote: "'Ideals are dead things,' Kaladin said, 'unless they have people behind them. Laws exist not for themselves, but for those they serve.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
 ]
-const targetQuotes = [
-  "Don't smoke cigars",
-  "Try to rebut me this is a very long quote what happens if it's super duper uber long? Will it run off the page if its too long? I don't know but we need to find out so we type out this very long thing as a test. Just to see if it becomes super long.Also, REBUT. Rebut. All the ReBuTs.",
-  "Sissy another name for sister",
-  "Humph! I'm upset",
-]
-
 
 const WORD_LENGTH = 5
 const FLIP_ANIMATION_DURATION = 500
@@ -13003,7 +13387,7 @@ const DANCE_ANIMATION_DURATION = 500
 const keyboard = document.querySelector("[data-keyboard]")
 const alertContainer = document.querySelector("[data-alert-container]")
 const winAlertContainer = document.querySelector("[win-alert-container]")
-const offsetFromDate = new Date(2026, 11, 10)
+const offsetFromDate = new Date(2026, 11, 20)
 
 const pageDateStr = document.querySelector("[page-date]").textContent.split(" ")[1]
 const pageKey = pageDateStr
@@ -13014,12 +13398,15 @@ const pageDate = new Date(parseInt(pageDateSplit[0], 10), parseInt(pageDateSplit
 const msOffset = pageDate - offsetFromDate
 const dayOffset = msOffset / 1000 / 60 / 60 / 24
 const wordIndex = Math.floor(dayOffset)
-const targetQuote = targetQuotes[wordIndex]
-const targetWord = targetWords[wordIndex]
+const targetQuote = wordles[wordIndex].quote
+const targetBook = wordles[wordIndex].book
+const targetAuthor = wordles[wordIndex].author
+const targetWord = wordles[wordIndex].word.toLowerCase()
 var wonGame = "False"
 var withoutGreen = targetWord
 var results = ""
 var guessGrid = document.querySelector("[data-guess-grid]")
+
 
 if (typeof(Storage) !== "undefined") {
   if (localStorage[pageKey + "_guessGrid_inner"]) {
@@ -13218,14 +13605,6 @@ function showWinAlert(message, duration = 7500) {
   const alert = document.createElement("div")
   alert.classList.add("win-alert")
 
-  const closeButton = document.createElement("span")
-  closeButton.classList.add("closebtn")
-  closeButton.textContent = String.fromCharCode(215)
-  closeButton.onclick = function () {
-    alert.classList.add("hide")
-    keyboard.classList.remove("hide")
-    guessGrid.classList.remove("hide")
-  }
 
   const shareButton = document.createElement("div")
   shareButton.classList.add("share-button")
@@ -13236,6 +13615,17 @@ function showWinAlert(message, duration = 7500) {
   shareButton.onclick = function () {
     navigator.share(shareData)
   }
+
+  const closeButton = document.createElement("span")
+  closeButton.classList.add("closebtn")
+  closeButton.textContent = String.fromCharCode(215)
+  closeButton.onclick = function () {
+    alert.classList.add("hide")
+    shareButton.classList.add("hide")
+    keyboard.classList.remove("hide")
+    guessGrid.classList.remove("hide")
+  }
+
 
   const solution = document.createElement("div")
 
@@ -13251,34 +13641,80 @@ function showWinAlert(message, duration = 7500) {
 
   const quote = document.createElement("p")
 
-  const regex = new RegExp(targetWord, "gi")
-  const splitQuote = targetQuote.split(regex)
-  const foundWord = Array.from(targetQuote.matchAll(regex))
+  const targetWordRegex = new RegExp(targetWord, "gi")
+  const breakRegex = new RegExp("<br>", "g")
+  const splitQuote = targetQuote.split(targetWordRegex)
+  const foundWord = Array.from(targetQuote.matchAll(targetWordRegex))
+  const bookPara = document.createElement("div")
+  bookPara.classList.add("book")
+  bookPara.textContent = " - " + targetBook + ", " + targetAuthor
+  quote.prepend(bookPara)
+  quote.prepend(document.createElement("br"))
   const quotePara1 = document.createElement("span")
   quotePara1.textContent = "\""
   quote.prepend(quotePara1)
-  for (let i = splitQuote.length; i > 0; i--) {
+  for (let i = splitQuote.length-1; i > 0; i--) {
+    const splitLineBreak = splitQuote[i].split(breakRegex)
+    if (splitLineBreak === undefined) { 
+      const quotePara = document.createElement("span")
+      quotePara.classList.add("quote")
+      quotePara.textContent = splitQuote[i]
+      quote.prepend(quotePara)
+    } else {
+    for (let j = splitLineBreak.length-1; j > 0; j--) {
+      const quotePara = document.createElement("span")
+      quotePara.classList.add("quote")
+      quotePara.textContent = splitLineBreak[j]
+      quote.prepend(quotePara)
+
+      const lineBreak = document.createElement("br")
+      quote.prepend(lineBreak)
+    }
     const quotePara = document.createElement("span")
-    quotePara.textContent = splitQuote[i]
     quotePara.classList.add("quote")
+    quotePara.textContent = splitLineBreak[0]
     quote.prepend(quotePara)
-    const quoteSpan = document.createElement("span")
-    quoteSpan.classList.add("quote-key-word")
-    quoteSpan.textContent = foundWord[i-1]
-    quote.prepend(quoteSpan)
+    }
+    const keyWordSpan = document.createElement("span")
+    keyWordSpan.classList.add("quote-key-word")
+    keyWordSpan.textContent = foundWord[i-1]
+    quote.prepend(keyWordSpan)
   }
-  const quotePara = document.createElement("span")
-  quotePara.textContent = splitQuote[0]
-  quote.classList.add("quote")
-  quote.prepend(quotePara)
+  const splitLineBreak = splitQuote[0].split(breakRegex)
+  if (splitLineBreak === undefined) { 
+      const quotePara = document.createElement("span")
+      quotePara.classList.add("quote")
+      quotePara.textContent = splitQuote[i]
+      quote.prepend(quotePara)
+    } else {
+    for (let j = splitLineBreak.length-1; j > 0; j--) {
+      const quotePara = document.createElement("span")
+      quotePara.classList.add("quote")
+      quotePara.textContent = splitLineBreak[j]
+      quote.prepend(quotePara)
+
+      const lineBreak = document.createElement("br")
+      quote.prepend(lineBreak)
+    }
+    const quotePara = document.createElement("span")
+    quotePara.classList.add("quote")
+    quotePara.textContent = splitLineBreak[0]
+    quote.prepend(quotePara)
+  }
   const quotePara2 = document.createElement("span")
   quotePara2.textContent = "\""
   quote.prepend(quotePara2)
 
-  alert.prepend(shareButton)
+/*const quotePara = document.createElement("span")
+  quotePara.textContent = splitQuote[0]
+  quote.classList.add("quote")
+  quote.prepend(quotePara)
+   */
+
   alert.prepend(quote)
   alert.prepend(solution)
   alert.prepend(closeButton)
+  winAlertContainer.prepend(shareButton)
   winAlertContainer.prepend(alert)
   keyboard.classList.add("hide")
   guessGrid.classList.add("hide")

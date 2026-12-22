@@ -124,6 +124,7 @@ body {
 .tile[data-state="correct"] {
   border: none;
   color: #F5F3ED;
+  /*background-color: #4f7d73;*/
   background-color: #6baa64;
 }
 
@@ -234,13 +235,14 @@ body {
 }
 
 .win-alert {
-  height: 300%vh; 
-  width: 200%vw;
+  position: relative;
+  width: 75vw;
+  height: 40vh; 
   background-color: white;
   padding: 2vh;
   font-family: "Optima";
   border-style: solid;
-  border-color: gray;
+  border-color: #5a175d;
   border-radius: .5vh;
   opacity: 1;
   text-align: center;
@@ -273,11 +275,12 @@ body {
 }
 
 .share-button {
+  position: relative;
   margin-left: 0px;
   font-size: 2vh;
-  text-align: left;
-  transform: translate(-275%,5%);
-  color: gray;
+  align: right;
+  transform: translate(24vw, -6vh);
+  color: #89598b;
   font-weight: bold;
   float: right;
   cursor: pointer;
@@ -285,7 +288,11 @@ body {
 }
 
 .share-button:hover {
-  color: black;
+  color: #5a175d;
+}
+
+.share-button.hide{
+  opacity: 0;
 }
 
 .solution {
@@ -299,28 +306,66 @@ body {
   font-size: 2.5vh;
   font-weight: bold;
   color: transparent;
-  background: linear-gradient(135deg, #0E678C, #41B9EC, #0E678C);
+  background: linear-gradient(135deg, #265f52, #49B69D, #265f52);
   background-clip: text;
   background-size: 200% 100%;
   animation: shimmer 5s linear infinite
 }
 
 .quote {
-  width: 30vw;
-  height: 20vh;
+  width: 75vw;
+  height: 25vh;
   font-size: 2vh;
   margin-bottom: 4vh;
   white-space: normal;
 }
 
+.book {
+  width: 75vw;
+  height: 25vh;
+  font-size: 2vh;
+  white-space: normal;
+  color: #888888;
+  padding-top: .75vh;
+}
+
+
+
 .quote-key-word {
   font-size: 2.1vh;
   font-wieght: bold;
   color: transparent;
-  background: linear-gradient(135deg, #0E678C, #41B9EC, #0E678C);
+  background: linear-gradient(135deg, #265f52, #49B69D, #265f52);
   background-clip: text;
   background-size: 200% 100%;
   animation: shimmer 5s linear infinite
+}
+
+.footer-quote {
+  font-size: 2.1vh;
+  font-family: optima;
+  color: gray; */#80968a;*/
+}
+
+.footer-quote-author {
+  font-size: 2.1vh;
+  font-family: optima;
+  color: gray; */#80968a;*/
+}
+
+.new-quote-button {
+  font-size: 2.15vh;
+  font-family: Optima;
+  float: right;
+  transform: translate(500%vw, 500%vw);
+  color: transparent;
+  background: linear-gradient(135deg, #265a47, #81cbaf, #265a47);
+  background-clip: text;
+  background-size: 200% 100%;
+  animation: shimmer 5s linear infinite
+}
+.new-quote-button:hover {
+  color: #265a47;
 }
 
 @keyframes shimmer {
