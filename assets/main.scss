@@ -70,3 +70,30 @@
 a:visited{
   color: #7e4a81
 }
+
+.footer-quote {
+  font-size: 2.1vh;
+  font-family: optima;
+  color: gray; */#80968a;*/
+}
+
+.footer-quote-author {
+  font-size: 2.1vh;
+  font-family: optima;
+  color: gray; */#80968a;*/
+}
+
+.new-quote-button {
+  font-size: 2.15vh;
+  font-family: Optima;
+  float: right;
+  transform: translate(500%vw, 500%vw);
+  color: transparent;
+  background: linear-gradient(135deg, #265a47, #81cbaf, #265a47);
+  background-clip: text;
+  background-size: 200% 100%;
+  animation: shimmer 5s linear infinite
+}
+.new-quote-button:hover {
+  color: #265a47;
+}
