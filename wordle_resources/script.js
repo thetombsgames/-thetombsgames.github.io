@@ -13386,7 +13386,7 @@ const FLIP_ANIMATION_DURATION = 500
 const DANCE_ANIMATION_DURATION = 500
 const keyboard = document.querySelector("[data-keyboard]")
 const alertContainer = document.querySelector("[data-alert-container]")
-const winAlertContainer = document.querySelector("[win-alert-container]")
+const endAlertContainer = document.querySelector("[win-alert-container]")
 const offsetFromDate = new Date(2026, 11, 20)
 
 const pageDateStr = document.querySelector("[page-date]").textContent.split(" ")[1]
@@ -13402,7 +13402,7 @@ const targetQuote = wordles[wordIndex].quote
 const targetBook = wordles[wordIndex].book
 const targetAuthor = wordles[wordIndex].author
 const targetWord = wordles[wordIndex].word.toLowerCase()
-var wonGame = "False"
+var endGame = "False"
 var withoutGreen = targetWord
 var results = ""
 var guessGrid = document.querySelector("[data-guess-grid]")
@@ -13427,19 +13427,19 @@ if (typeof(Storage) !== "undefined") {
     localStorage.setItem(pageKey + "_results", results)
   }
 
-  if (localStorage[pageKey + "_wonGame"]) {
-    wonGame = localStorage.getItem(pageKey + "_wonGame")
+  if (localStorage[pageKey + "_endGame"]) {
+    endGame = localStorage.getItem(pageKey + "_endGame")
   } else {
-    localStorage.setItem(pageKey + "_wonGame", wonGame)
+    localStorage.setItem(pageKey + "_endGame", endGame)
   } 
 
 }
 
 startInteraction()
 
-if (wonGame === "True") {
+if (endGame === "True") {
   stopInteraction()
-  showWinAlert(5000)
+  showEndAlert("False", 5000)
 }
 
 function startInteraction() {
@@ -13536,10 +13536,14 @@ function flipTile(tile, index, array, guess) {
   if (index === 0) {
   for (let i = 0; i < 5; i++) {
     if (targetWord[i] === guess[i]) {
-      withoutGreen = withoutGreen.slice(0, i) + withoutGreen.slice(i+1, withoutGreen.length)
+      withoutGreen = withoutGreen.slice(0, i) + withoutGreen.slice(i+1, withoutGreen.length-1)
     }
   }
+  
+
   }
+
+  showAlert(withoutGreen)
 
   tile.addEventListener(
     "transitionend",
@@ -13600,8 +13604,10 @@ function showAlert(message, duration = 500) {
   }, duration)
 }
 
-function showWinAlert(message, duration = 7500) {
-  showAlert("Amazing!")
+function showEndAlert(won, duration = 7500) {
+  if (won === "True") {
+    showAlert("Amazing!")
+  }
   const alert = document.createElement("div")
   alert.classList.add("win-alert")
 
@@ -13714,8 +13720,8 @@ function showWinAlert(message, duration = 7500) {
   alert.prepend(quote)
   alert.prepend(solution)
   alert.prepend(closeButton)
-  winAlertContainer.prepend(shareButton)
-  winAlertContainer.prepend(alert)
+  endAlertContainer.prepend(shareButton)
+  endAlertContainer.prepend(alert)
   keyboard.classList.add("hide")
   guessGrid.classList.add("hide")
   if (duration == null) return
@@ -13736,16 +13742,18 @@ function shakeTiles(tiles) {
 
 function checkWinLose(guess, tiles) {
   if (guess === targetWord) {
-    showWinAlert(5000)
     danceTiles(tiles)
+    showEndAlert("True")
     stopInteraction()
-    localStorage.setItem(pageKey + "_wonGame", "True")
+    localStorage.setItem(pageKey + "_endGame", "True")
     return
   }
 
   const remainingTiles = guessGrid.querySelectorAll(":not([data-letter])")
   if (remainingTiles.length === 0) {
-    showAlert(targetWord.toUpperCase(), null)
+    showAlert("Better luck next time!", null)
+    showEndAlert("False")
+    localStorage.setItem(pageKey + "_endGame", "True")
     stopInteraction()
   }
 }
