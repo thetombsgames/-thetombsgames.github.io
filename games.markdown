@@ -19,7 +19,6 @@ permalink: /games/
 .tag-link {
   color: #49B69D;
 }
-
 </style>
 
 <script>
