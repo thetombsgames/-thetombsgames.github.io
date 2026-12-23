@@ -13757,7 +13757,7 @@ function checkWinLose(guess, tiles) {
 
   const remainingTiles = guessGrid.querySelectorAll(":not([data-letter])")
   if (remainingTiles.length === 0) {
-    showAlert("Better luck next time!", null)
+    showAlert("Better luck next time!")
     showEndAlert("False")
     localStorage.setItem(pageKey + "_endGame", "True")
     stopInteraction()
