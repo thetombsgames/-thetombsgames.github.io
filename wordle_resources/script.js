@@ -13522,39 +13522,45 @@ function submitGuess() {
     return
   }
 
+  greenInds = []
+  for (let i = 0; i < 5; i++) {
+    if (targetWord[i] === guess[i]) {
+      greenInds.push(i)
+  }
+  }
+  withoutGreen = targetWord
+  for (let i = greenInds.length-1; i>=0; i--) {
+      j = greenInds[i]
+      withoutGreen = withoutGreen.slice(0, j) + withoutGreen.slice(j+1)
+  }
+  yellowInds = []
+  for (let i = 0; i < 5; i++) {
+    if (withoutGreen.includes(guess[i])) {
+      withoutGreen = withoutGreen.replace(guess[i], '')
+      yellowInds.push(i)
+    } 
+  }
+  
   stopInteraction()
-  activeTiles.forEach((...params) => flipTile(...params, guess))
+  activeTiles.forEach((...params) => flipTile(...params, guess, greenInds, yellowInds))
 }
 
-function flipTile(tile, index, array, guess) {
+function flipTile(tile, index, array, guess, greenInds, yellowInds) {
   const letter = tile.dataset.letter
   const key = keyboard.querySelector(`[data-key="${letter}"i]`)
   setTimeout(() => {
     tile.classList.add("flip")
   }, (index * FLIP_ANIMATION_DURATION) / 2)
   
-  if (index === 0) {
-  for (let i = 0; i < 5; i++) {
-    if (targetWord[i] === guess[i]) {
-      withoutGreen = withoutGreen.slice(0, i) + withoutGreen.slice(i+1, withoutGreen.length-1)
-    }
-  }
-  
-
-  }
-
-  showAlert(withoutGreen)
-
   tile.addEventListener(
     "transitionend",
     () => {
       tile.classList.remove("flip")
-      if (targetWord[index] === letter) {
+      if (greenInds.includes(index)) {
         tile.dataset.state = "correct"
         key.classList.add("correct")
         results = results + "🟩"
-      } else if (withoutGreen.includes(letter)) {
-        withoutGreen = withoutGreen.replace(letter, '')
+      } else if (yellowInds.includes(index)) {
         tile.dataset.state = "wrong-location"
         key.classList.add("wrong-location")
         results = results + "🟨"
