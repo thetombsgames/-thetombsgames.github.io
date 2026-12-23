@@ -5,5 +5,4 @@
 layout: games #home
 
 ---
-
 <div class="date" page-date> {{ page.date}} </div>
