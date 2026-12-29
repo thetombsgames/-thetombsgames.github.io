@@ -53,6 +53,7 @@ body {
 .key > svg {
   width: 2.5vh;
   height: 2.5vh;
+  pointer-events: none;
 }
 
 .key:hover, .key:focus {

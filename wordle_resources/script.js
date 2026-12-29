@@ -12973,68 +12973,33 @@ const dictionary = [
   "shave",
 ]
 const wordles = [
-    {
-      word: "death",
-      quote: "The death is my life, the strength becomes my weakness, the journey has ended.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Way of Kings"
+     {
+      word: "water",
+      quote: "Do not mistake me for my mask. You see light dappling on the water and forget the deep, cold dark beneath.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
     },
     {
-      word: "stone",
-      quote: "Once saw a spindly man carrying a stone larger than his head upon his back, the passage went...Many give way before him, but so few are willing to step in and help carry the stone.",
+      word: "grand",
+      quote: "Do you know how many grand romances would have avoided tragedy if the hero had thought, 'You know, maybe I should ask her if she likes me first'?",
       author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Way of Kings"
+      series: "",
+      book: "Tress of the Emerald"
     },
     {
-      word: "carry",
-      quote: "Once saw a spindly man carrying a stone larger than his head upon his back, the passage went...Many give way before him, but so few are willing to step in and help carry the stone.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Way of Kings"
+      word: "night",
+      quote: "I've always liked the moonless night best. It's easier to say things in the dark. It's easier to be yourself.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
     },
     {
-      word: "prize",
-      quote: "Sometimes the prize is not worth the costs. The means by which we achieve victory are as important as the victory itself.",
+      word: "avoid",
+      quote: "You can't just avoid the game by saying you don't want to play.",
       author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Way of Kings"
-    },
-    {
-      word: "child",
-      quote: "A man’s emotions are what define him, and control is the hallmark of true strength. To lack feeling is to be dead, but to act on every feeling is to be a child.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Way of Kings"
-    },
-    {
-      word: "start",
-      quote: "Somebody has to start. Somebody has to step forward and do what is right, because it is right.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Way of Kings"
-    },
-    {
-      word: "crack",
-      quote: "Expectations were like fine pottery. The harder you held them, the more likely they were to crack.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Way of Kings"
-    },
-    {
-      word: "story",
-      quote: "A story doesn't live until it is imagined in someone's mind.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Way of Kings"
-    },
-    {
-      word: "stray",
-      quote: "'Brightness...I believe you stray into sarcasm.'<br>'Funny. I thought I'd run straight into it, screaming at the top of my lungs.'",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Way of Kings"
+      series: "Mistborn",
+      book: "The Final Empire"
     },
     {
       word: "worth",
@@ -13043,12 +13008,61 @@ const wordles = [
       series: "Stormlight Archive",
       book: "Way of Kings"
     },
-    {
-      word: "guilt",
-      quote: "Overcome your guilt. Care, but not too much. Take responsibility, but don't blame yourself. Protect, save, help- but know when to give up. They're precarious ledges to walk. How do I do it?",
+     {
+      word: "dream",
+      quote: "The question,’ she replied, ‘is not whether you will love, hurt, dream, and die. It is what you will love, why you will hurt, when you will DREAM, and how you will die. This is your choice. You cannot pick the destination, only the path.'",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
-      book: "Way of Kings"
+      book: "Words of Radiance"
+     },
+    {
+      word: "penny",
+      quote: "Anyone can love a thing because. That's as easy as putting a penny in your pocket. But to love something despite. To know the flaws and love them too. That is rare and pure and perfect.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+     },
+    {
+      word: "tribe",
+      quote: "We can't go on helping the Tribe. StarClan knows, I have a lot of sympathy for them, but they have their life and we have ours",
+      author: "Erin Hunter",
+      series: "Omen of the Stars",
+      book: "Sign of the Moon"
+    },
+    {
+      word: "every",
+      quote: "Plan every battle as if you will inevitably retreat, but fight every battle like there is no backing down.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "brave",
+      quote: "There is a great difference between being fearless and being brave.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "dress",
+      quote: "'You are normal,' Drehy said. 'Or rather, nobody is normal. Normal doesn’t exist. So if we slavishly try to dress ourselves to imitate it, all we’re really doing is becoming a different kind of abnormal—a miserable kind.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "cruel",
+      quote: "If a storm blows down your house, or breaks a tree, you don't say the storm was mean. It was cruel. It acted according to its nature and something unfortunately was hurt. The same is true of Denna.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "light",
+      quote: "Something stirred inside of Dalinar. A warmth that he had known once before. A warm, calming light.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
     },
     {
       word: "offer",
@@ -13058,11 +13072,46 @@ const wordles = [
       book: "Way of Kings"
     },
     {
+      word: "short",
+      quote: "The second was some rather bad poetry, but it was short, and I forced my way through by gritting my teeth and occasionally closing one eye so as not to damage the entirety of my brain.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "still",
+      quote: "I'm not really sure why. But... do you stop loving someone just because they betray you? I don't think so. That's what makes the betrayal hurt so much - pain, frustration, anger... and I still loved her. I still do.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "going",
+      quote: "If you are going to impose your will on the world, you must have control over what you believe.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
       word: "those",
       quote: "'There are two kinds of people in this world, son. Those who save lives, and those who take lives.'<br>'And what of those who protect and defend? Those who save lives by taking lives?'<br>'That's like trying to stop a storm by blowing harder. Ridiculous. You can't protect by killing.'",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
       book: "Way of Kings"
+    },
+    {
+      word: "cloak",
+      quote: "The right belief is like a good cloak, I think. If it fits you well, it keeps you warm and safe. The wrong fit however, can suffocate.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "track",
+      quote: "'I kind of lost track of time…'<br>'For two hours?'<br>'There were books involved.'",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
     },
     {
       word: "store",
@@ -13072,74 +13121,32 @@ const wordles = [
       book: "Way of Kings"
     },
     {
-      word: "FALSE",
-      quote: "In the end, I must proclaim that no good can be achieved of false means. For the substance of our existence is not in the achievement, but in the method.",
+      word: "knack",
+      quote: "I swear I've never met a man who has your knack for lack of social grace. If you weren't naturally charming, someone would have stabbed you by now.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "light",
+      quote: "Words are pale shadows of forgotten names. As names have power, words have power. Words can light fires in the minds of men. Words can wring tears from the hardest hearts.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "death",
+      quote: "The death is my life, the strength becomes my weakness, the journey has ended.",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
       book: "Way of Kings"
     },
     {
-      word: "honor",
-      quote: "Honor is dead. But I'll see what I can do.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "block",
-      quote: "Do not let your assumptions about a culture block your ability to perceive the individual, or you will fail.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "claim",
-      quote: "'You sent him to the sky to die, assassin,' Kaladin said, Stormlight puffing from his lips, 'but the sky and the winds are mine. I claim them, as I now claim your life.'",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "where",
-      quote: "Words are where most change begins.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "crazy",
-      quote: "'I don't talk to myself because I'm crazy.'<br>'No?'<br>'I do it because I'm awesome.'",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "glory",
-      quote: "Onward, then! To glory and some such nonsense.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "blind",
-      quote: "Two blind men waited at the end of an era, contemplating beauty.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "chasm",
-      quote: "'How . . .' Dalinar said. 'You fell into a chasm!'<br>'I fell face-first, sir,' Kaladin said, 'and fortunately, I’m particularly hard-headed.'",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "belch",
-      quote: "I’m so storming pure I practically belch rainbows.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
+      word: "whole",
+      quote: "He would have fought the whole of StarClan for her, Feathertail knew that, but he had to see that this time fighting would do no good.",
+      author: "Erin Hunter",
+      series: " The New Prophecy",
+      book: "Moonrise"
     },
     {
       word: "teeth",
@@ -13149,18 +13156,53 @@ const wordles = [
       book: "Words of Radiance"
     },
     {
-      word: "abuse",
-      quote: "The world isn't fair? What a huge revelation! Some people in power abuse those they have power over? Amazing! When did this start happening?",
+      word: "serve",
+      quote: "'Ideals are dead things,' Kaladin said, 'unless they have people behind them. Laws exist not for themselves, but for those they serve.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "where",
+      quote: "Words are where most change begins.",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
       book: "Words of Radiance"
     },
     {
-      word: "peppy",
-      quote: "'When did you get so peppy?' she shouted.<br>'Ever since I assumed I was dead, then I suddenly wasn't.'<br>'Then remind me to try to kill you once in a while,' she snapped. 'If I succeed, it will make me feel better, and if I fail, it will make you feel better. Everyone wins!'",
+      word: "story",
+      quote: "A story doesn't live until it is imagined in someone's mind.",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
-      book: "Words of Radiance"
+      book: "Way of Kings"
+    },
+    {
+      word: "enjoy",
+      quote: "When we are children we seldom think of the future. This innocence leaves us free to enjoy ourselves as few adults can. The day we fret about the future is the day we leave our childhood behind.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "other",
+      quote: "Why would I want to win anything other than a beautiful game?",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "point",
+      quote: "That's the point, isn't it? We have to live on, no matter how hard it gets. We'll win in the end.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "leave",
+      quote: "There are times when the mind is dealt such a blow it hides itself in insanity. While this may not seem beneficial, it is. There are times when reality is nothing but pain, and to escape that pain the mind must leave reality behind.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
     },
     {
       word: "found",
@@ -13170,57 +13212,22 @@ const wordles = [
       book: "Words of Radiance"
     },
     {
-      word: "exist",
-      quote: "I’m certain some will feel threatened by this record. Some few may feel liberated. Most will simply feel that it should not exist. I needed to write it anyway.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
+      word: "anger",
+      quote: "Anger can keep you warm at night, and wounded pride can spur a man to wondrous things.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
     },
     {
-      word: "dream",
-      quote: "The question,’ she replied, ‘is not whether you will love, hurt, dream, and die. It is what you will love, why you will hurt, when you will DREAM, and how you will die. This is your choice. You cannot pick the destination, only the path.'",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
+      word: "teach",
+      quote: "It's the questions we can't answer that teach us the most. They teach us how to think. If you give a man an answer, all he gains is a little fact. But give him a question and he'll look for his own answers.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
     },
     {
-      word: "forge",
-      quote: "'Ten spears go to battle,' he whispered, 'and nine shatter. Did the war FORGE the one that remained? No, Amaran. All the war did was identify the spear that would not break.'",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "began",
-      quote: "'Yes, I began my journey alone, and I ended it alone. But that does not mean that I walked alone.'",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "trust",
-      quote: "You tried to help the people of the market. You mostly failed. This is life. The longer you live, the more you fail. Failure is the mark of a life well lived. In turn, the only way to live without failure is to be of no use to anyone. Trust me, I've practiced",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "trick",
-      quote: "The trick to happiness wasn’t in freezing every momentary pleasure and clinging to each one, but in ensuring one’s life would produce many future moments to anticipate.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "again",
-      quote: "'I did kill the people of Rathalas,' Dalinar shouted. 'You might have been there, but I made the choice. I decided!' He stilled. 'I killed her. It hurts so much, but I did it. I accept that. You cannot have her. You cannot take her from me again.'",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Words of Radiance"
-    },
-    {
-      word: "light",
-      quote: "Something stirred inside of Dalinar. A warmth that he had known once before. A warm, calming light.",
+      word: "abuse",
+      quote: "The world isn't fair? What a huge revelation! Some people in power abuse those they have power over? Amazing! When did this start happening?",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
       book: "Words of Radiance"
@@ -13233,6 +13240,209 @@ const wordles = [
       book: "Words of Radiance"
     },
     {
+      word: "blind",
+      quote: "Two blind men waited at the end of an era, contemplating beauty.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "meant",
+      quote: "That was another lesson I had learned perhaps too well: people meant pain.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "place",
+      quote: "It's hard to be wrongfully accused, but it's worse when the people looking down on you are clods who have never read a book or traveled more than twenty miles from the place they were born.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "sweep",
+      quote: "There are so many men, all endlessly attempting to sweep me off my feet. And there is one of you, trying just the opposite. Making sure my feet are firm beneath me, lest I fall.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "paint",
+      quote: "One of the great tragedies of life is knowing how many people in the world are made to soar, paint, sing, or steer—except they never get the chance to find out.",
+      author: "Brandon Sanderson",
+      series: "",
+      book: "Tress of the Emerald"
+    },
+    {
+      word: "dying",
+      quote: "I'm not frightened of joining StarClan! The forest is dying anyway. At least in StarClan, Feathertail will be waiting for me!",
+      author: "Erin Hunter",
+      series: " The New Prophecy",
+      book: "Dawn"
+    },
+    {
+      word: "happy",
+      quote: "'How do you do that?' Mennis asked, frowning.<br>'What?'<br>'Smile so much.'<br>'Oh, I’m just a happy person.'",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "honor",
+      quote: "Honor is dead. But I'll see what I can do.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "enter",
+      quote: "Why can't you see? This isn't about good or evil. Morality doesn't even enter into it. Good men will kill as quickly for what they want as evil men—only the things they want are different.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "faith",
+      quote: "What is belief—what is faith—if you don't continue it after failure?",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "fault",
+      quote: "How convenient to believe that people are poor because they didn’t care enough about being rich. That they just didn’t pray hard enough. So convenient to make suffering their own fault, rather than life being unfair and birth mattering more than aptitude.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "label",
+      quote: "'What are the three most important rules of the chemist?'<br>This I knew from Ben. 'Label clearly. Measure twice. Eat elsewhere.'",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "stray",
+      quote: "'Brightness...I believe you stray into sarcasm.'<br>'Funny. I thought I'd run straight into it, screaming at the top of my lungs.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "child",
+      quote: "It gets tiresome being spoken to as if you are a child, even if you happen to be one.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "until",
+      quote: "Just pity him, my boy. Tomorrow we'll be on our way, but he'll have to keep his own disagreeable company until the day he dies.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "trite",
+      quote: "The thing is, the deepest truths always sound a little trite. Because we all know them, and feel foolish being reminded.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "enjoy",
+      quote: "Enjoy memories, yes, but don't be a slave to who you wish you once had been.",
+      author: "Brandon Sanderson",
+      series: "",
+      book: "Tress of the Emerald"
+    },
+    {
+      word: "music",
+      quote: "You do not know the first note of the music that moves me.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "quiet",
+      quote: "A long stretch of road will teach you more about yourself than a hundred years of quiet introspection.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "fault",
+      quote: "Its like he knows he's better than you, but doesn't look down on you for it because he knows it's not your fault.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "thing",
+      quote: "Congratulations. That was the stupidest thing I've ever seen. Ever.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "trick",
+      quote: "The trick to happiness wasn’t in freezing every momentary pleasure and clinging to each one, but in ensuring one’s life would produce many future moments to anticipate.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "FALSE",
+      quote: "In the end, I must proclaim that no good can be achieved of false means. For the substance of our existence is not in the achievement, but in the method.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "start",
+      quote: "Somebody has to start. Somebody has to step forward and do what is right, because it is right.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "build",
+      quote: "It's like everyone tells a story about themselves inside their own head. Always. All the time. That story makes you what you are. We build ourselves out of that story.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "whole",
+      quote: "But make sure you're getting enough prey and rest, and remember...the final responsibility is mine. You don't hold the whole Clan in your paws. I just need you to do what you can. I'll take care of the rest.",
+      author: "Erin Hunter",
+      series: "Omen of the Stars",
+      book: "The Last Hope"
+    },
+    {
+      word: "horse",
+      quote: "He ate my horse.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "child",
+      quote: "A man’s emotions are what define him, and control is the hallmark of true strength. To lack feeling is to be dead, but to act on every feeling is to be a child.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "exist",
+      quote: "I’m certain some will feel threatened by this record. Some few may feel liberated. Most will simply feel that it should not exist. I needed to write it anyway.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
       word: "right",
       quote: "But merely being tradition does not make something worthy, Kadash. We can't just assume that because something is old it is right.",
       author: "Brandon Sanderson",
@@ -13240,71 +13450,155 @@ const wordles = [
       book: "Words of Radiance"
     },
     {
-      word: "wrong",
-      quote: "Love wasn’t about being right or wrong, but about standing up and helping when your partner’s back was bowed.",
+      word: "glory",
+      quote: "Onward, then! To glory and some such nonsense.",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
       book: "Words of Radiance"
     },
     {
-      word: "truth",
-      quote: "In my painful experience, the truth may be simple, but it is rarely easy.",
+      word: "touch",
+      quote: "A poet is a musician who can't sing. Words have to find a man's mind before they can touch his heart, and some men's minds are woeful small targets. Music touches their hearts directly no matter how small or stubborn the mind of the man who listens.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "other",
+      quote: "'But still, you want us to persuade Onestar not to attack us unless he has no other option? Won't we look like cowards?'  <br>'We're not cowards, but why should we fight pointless battles to prove it?'",
+      author: "Erin Hunter",
+      series: " Power of Three",
+      book: "Dark River"
+    },
+    {
+      word: "birth",
+      quote: "How convenient to believe that people are poor because they didn’t care enough about being rich. That they just didn’t pray hard enough. So convenient to make suffering their own fault, rather than life being unfair and birth mattering more than aptitude.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Wind and Truth"
+    },
+    {
+      word: "drive",
+      quote: "Well, parents have to say things like that. They’re required to see the best in their children, otherwise living with the little sociopaths would drive a person mad.",
+      author: "Brandon Sanderson",
+      series: "",
+      book: "Tress of the Emerald"
+    },
+    {
+      word: "stray",
+      quote: "If I seem to wander, if I seem to stray, remember that true stories seldom take the straightest way",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "sweet",
+      quote: "Isn't that the way of the world? We want the sweet things, but we need the unpleasant ones.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "three",
+      quote: "I also felt guilty about the three pens I'd stolen, but only for a second. And since there was no convenient way to give them back, I stole a bottle of ink before I left.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "crack",
+      quote: "Expectations were like fine pottery. The harder you held them, the more likely they were to crack.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "judge",
+      quote: "I've found that in both Allomancy and life, the person who can best judge the consequences of their actions will be the most successful.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "began",
+      quote: "'Yes, I began my journey alone, and I ended it alone. But that does not mean that I walked alone.'",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
       book: "Words of Radiance"
     },
     {
-      word: "every",
-      quote: "Plan every battle as if you will inevitably retreat, but fight every battle like there is no backing down.",
+      word: "crazy",
+      quote: "'I don't talk to myself because I'm crazy.'<br>'No?'<br>'I do it because I'm awesome.'",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
       book: "Words of Radiance"
     },
     {
-      word: "worse",
-      quote: "'It will,' Wit said, 'but then it will get better. Then it will get worse again. Then better. This is life, and I will not lie by saying every day will be sunshine. But there will be sunshine again, and that is a very different thing to say. That is truth. I promise you, Kaladin: You will be warm again.'",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Rhythm of War"
+      word: "visit",
+      quote: "Death was like an unpleasant neighbor. You didn’t talk about him for fear he might hear you and decide to pay a visit.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
     },
     {
-      word: "speed",
-      quote: "Some people charged toward the goal, running for all they had. Others stumbled. But it wasn't the speed that mattered. It was the direction they were going.",
+      word: "claim",
+      quote: "'You sent him to the sky to die, assassin,' Kaladin said, Stormlight puffing from his lips, 'but the sky and the winds are mine. I claim them, as I now claim your life.'",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
-      book: "Rhythm of War"
+      book: "Words of Radiance"
     },
     {
-      word: "worst",
-      quote: "Kaladin’s anxiety began to subside, and he pushed through the worst of the darkness. He always emerged on the other side. Why was that so difficult to remember while in the middle of it?",
+      word: "chasm",
+      quote: "'How . . .' Dalinar said. 'You fell into a chasm!'<br>'I fell face-first, sir,' Kaladin said, 'and fortunately, I’m particularly hard-headed.'",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
-      book: "Rhythm of War"
+      book: "Words of Radiance"
     },
     {
-      word: "bleed",
-      quote: "Heroism is a myth you tell idealistic young people—specifically when you want them to go bleed for you.",
+      word: "forge",
+      quote: "'Ten spears go to battle,' he whispered, 'and nine shatter. Did the war FORGE the one that remained? No, Amaran. All the war did was identify the spear that would not break.'",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
-      book: "Rhythm of War"
+      book: "Words of Radiance"
+    },
+    {
+      word: "trust",
+      quote: "That's what trust is, Sazed thought. It's about giving someone else power over you. Power to hurt you.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "spine",
+      quote: "You lack the requisite spine and testicular fortitude to study under me.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "spade",
+      quote: "Call a jack a jack. Call a spade a spade. But always call a whore a lady. Their lives are hard enough, and it never hurts to be polite.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "alone",
+      quote: "You have a stone in your heart, and some days it's so heavy there is nothing to be done. But you don't have to be alone for it. You should have come to me. I understand.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "speak",
+      quote: "I am no poet. I do not love words for the sake of words. I love words for what they can accomplish. Similarly, I am no arithmetician. Numbers that speak only of numbers are of little interest to me.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
     },
     {
       word: "smile",
       quote: "You don't have to smile. You don't have to talk. But if you're going to be miserable, you might as well do it with friends.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Rhythm of War"
-    },
-    {
-      word: "spoil",
-      quote: "DON'T SPOIL STORIES!",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Rhythm of War"
-    },
-    {
-      word: "alive",
-      quote: "I know how you feel. Dark, like there's never been light in the world. Like everything in you is a void, and you wish you could just feel something. Anything. Pain would at least tell you you're alive. Instead you feel nothing. And you wonder, how can a man breathe, but already be dead?",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
       book: "Rhythm of War"
@@ -13317,39 +13611,60 @@ const wordles = [
       book: "Rhythm of War"
     },
     {
-      word: "heart",
-      quote: "'We need both heart and mind,' Lirin said. 'The heart might provide the purpose, but the head provides the method, the path. Passion is nothing without a plan. Wanting something doesn't make it happen.'",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Rhythm of War"
+      word: "sharp",
+      quote: "No matter how you spend your life, your wit will defend you more often than a sword. Keep it sharp!",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
     },
     {
-      word: "stood",
-      quote: "An oath could be broken, but a promise? A promise stood as long as you were still trying. A promise understood that sometimes your best wasn’t enough",
+      word: "carry",
+      quote: "Once saw a spindly man carrying a stone larger than his head upon his back, the passage went...Many give way before him, but so few are willing to step in and help carry the stone.",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
-      book: "Wind and Truth"
+      book: "Way of Kings"
     },
     {
-      word: "fault",
-      quote: "How convenient to believe that people are poor because they didn’t care enough about being rich. That they just didn’t pray hard enough. So convenient to make suffering their own fault, rather than life being unfair and birth mattering more than aptitude.",
+      word: "truth",
+      quote: "In my painful experience, the truth may be simple, but it is rarely easy.",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
-      book: "Wind and Truth"
+      book: "Words of Radiance"
     },
     {
-      word: "birth",
-      quote: "How convenient to believe that people are poor because they didn’t care enough about being rich. That they just didn’t pray hard enough. So convenient to make suffering their own fault, rather than life being unfair and birth mattering more than aptitude.",
-      author: "Brandon Sanderson",
-      series: "Stormlight Archive",
-      book: "Wind and Truth"
+      word: "learn",
+      quote: "I know you think you were doing the right thing, but you are only an apprentice. How can you possibly understand? Your duty is to listen and learn and leave the decision making to the warriors.",
+      author: "Erin Hunter",
+      series: " Power of Three",
+      book: "Dark River"
     },
     {
-      word: "dress",
-      quote: "'You are normal,' Drehy said. 'Or rather, nobody is normal. Normal doesn’t exist. So if we slavishly try to dress ourselves to imitate it, all we’re really doing is becoming a different kind of abnormal—a miserable kind.'",
+      word: "worry",
+      quote: "Oh, don’t worry. If you didn’t say some stupid things every once in a while, you certainly wouldn’t fit in with this group.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "piece",
+      quote: "When someone tells you a piece of their life, they’re giving you a gift, not granting you your due.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "blood",
+      quote: "That is how heavy a secret can become. It can make blood flow easier than ink.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "prize",
+      quote: "Sometimes the prize is not worth the costs. The means by which we achieve victory are as important as the victory itself.",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
-      book: "Wind and Truth"
+      book: "Way of Kings"
     },
     {
       word: "vital",
@@ -13359,6 +13674,195 @@ const wordles = [
       book: "Wind and Truth"
     },
     {
+      word: "stuck",
+      quote: "I was thinking that work is like fertilizer in that I'm glad it exists; I just don't ever want to get stuck in it.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "alive",
+      quote: "I know how you feel. Dark, like there's never been light in the world. Like everything in you is a void, and you wish you could just feel something. Anything. Pain would at least tell you you're alive. Instead you feel nothing. And you wonder, how can a man breathe, but already be dead?",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "world",
+      quote: "All the truth in the world is held in stories.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "heart",
+      quote: "'We need both heart and mind,' Lirin said. 'The heart might provide the purpose, but the head provides the method, the path. Passion is nothing without a plan. Wanting something doesn't make it happen.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "speed",
+      quote: "Some people charged toward the goal, running for all they had. Others stumbled. But it wasn't the speed that mattered. It was the direction they were going.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "chose",
+      quote: "I think given the choice between loving Mare - betrayal included - and never knowing her, I'd chose love. I risked, and I lost, but the risk was still worth it.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "worst",
+      quote: "Kaladin’s anxiety began to subside, and he pushed through the worst of the darkness. He always emerged on the other side. Why was that so difficult to remember while in the middle of it?",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "spoil",
+      quote: "DON'T SPOIL STORIES!",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "sound",
+      quote: "Too much truth confuses the facts. Too much honesty makes you sound insincere",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "stone",
+      quote: "Once saw a spindly man carrying a stone larger than his head upon his back, the passage went...Many give way before him, but so few are willing to step in and help carry the stone.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "grief",
+      quote: "He smiled despite the grief he felt at the deaths of his men; he smiled because that was what he did. That was how he proved to the Lord Ruler-and to himself-that he wasn't beaten.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
+      word: "sorry",
+      quote: "I'm sorry. You were brave. It's just that I'm finding it hard being injured and not able to help.",
+      author: "Erin Hunter",
+      series: " The New Prophecy",
+      book: "Midnight"
+    },
+    {
+      word: "peppy",
+      quote: "'When did you get so peppy?' she shouted.<br>'Ever since I assumed I was dead, then I suddenly wasn't.'<br>'Then remind me to try to kill you once in a while,' she snapped. 'If I succeed, it will make me feel better, and if I fail, it will make you feel better. Everyone wins!'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "belch",
+      quote: "I’m so storming pure I practically belch rainbows.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "stale",
+      quote: "We always pretend the ideals and culture of the past have aged like wine, but in truth, the ideas of the past tend to age more like biscuits. They simply get stale.",
+      author: "Brandon Sanderson",
+      series: "",
+      book: "Tress of the Emerald"
+    },
+    {
+      word: "block",
+      quote: "Do not let your assumptions about a culture block your ability to perceive the individual, or you will fail.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "never",
+      quote: "She taught me I should never do anything in private I did not want talked about in public, and cautioned me not to talk in my sleep.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "bleed",
+      quote: "Heroism is a myth you tell idealistic young people—specifically when you want them to go bleed for you.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "wrong",
+      quote: "Love wasn’t about being right or wrong, but about standing up and helping when your partner’s back was bowed.",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "mouth",
+      quote: "Half of seeming clever is keeping your mouth shut at the right times.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "again",
+      quote: "'I did kill the people of Rathalas,' Dalinar shouted. 'You might have been there, but I made the choice. I decided!' He stilled. 'I killed her. It hurts so much, but I did it. I accept that. You cannot have her. You cannot take her from me again.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Words of Radiance"
+    },
+    {
+      word: "adapt",
+      quote: "Truth is, people are as fluid as time is. We adapt to our situation like water in a strangely shaped jug, though it might take us a little while to ooze into all the little nooks. Because we adapt, we sometimes don’t recognize how twisted, uncomfortable, or downright wrong the container is that we’ve been told to inhabit.",
+      author: "Brandon Sanderson",
+      series: "",
+      book: "Tress of the Emerald"
+    },
+    {
+      word: "worse",
+      quote: "'It will,' Wit said, 'but then it will get better. Then it will get worse again. Then better. This is life, and I will not lie by saying every day will be sunshine. But there will be sunshine again, and that is a very different thing to say. That is truth. I promise you, Kaladin: You will be warm again.'",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Rhythm of War"
+    },
+    {
+      word: "taste",
+      quote: "You can’t taste a memory without tainting it with who you have become.",
+      author: "Brandon Sanderson",
+      series: "",
+      book: "Tress of the Emerald"
+    },
+    {
+      word: "watch",
+      quote: "They must be suffering as much as we are. It must be terrible for them to watch the forest being destroyed, and to be powerless to stop it. After all, it was once their home too.",
+      author: "Erin Hunter",
+      series: " The New Prophecy",
+      book: "Dawn"
+    },
+    {
+      word: "fruit",
+      quote: "The seeds of the past bear fruit in the present.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "bound",
+      quote: "If men should read these words, let them know that power is a heavy burden. Seek not to be bound by its chains.",
+      author: "Brandon Sanderson",
+      series: "Mistborn",
+      book: "The Final Empire"
+    },
+    {
       word: "first",
       quote: "You know what first drew me to you, Kaladin?' Wit asked. 'You did one of the most difficult things a man can do: you gave yourself a second chance.",
       author: "Brandon Sanderson",
@@ -13366,19 +13870,68 @@ const wordles = [
       book: "Wind and Truth"
     },
     {
-      word: "trite",
-      quote: "The thing is, the deepest truths always sound a little trite. Because we all know them, and feel foolish being reminded.",
+      word: "guilt",
+      quote: "Overcome your guilt. Care, but not too much. Take responsibility, but don't blame yourself. Protect, save, help- but know when to give up. They're precarious ledges to walk. How do I do it?",
+      author: "Brandon Sanderson",
+      series: "Stormlight Archive",
+      book: "Way of Kings"
+    },
+    {
+      word: "these",
+      quote: "I've waited a long time to show these flowers how pretty you are.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "shrug",
+      quote: "My shrug was so nonchalant it would make a cat jealous",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "small",
+      quote: "I only know one story. But oftentimes small pieces seem to be stories themselves.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "stood",
+      quote: "An oath could be broken, but a promise? A promise stood as long as you were still trying. A promise understood that sometimes your best wasn’t enough",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
       book: "Wind and Truth"
     },
     {
-      word: "serve",
-      quote: "'Ideals are dead things,' Kaladin said, 'unless they have people behind them. Laws exist not for themselves, but for those they serve.'",
+      word: "first",
+      quote: "Feel free to call me by my first name: Master.",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Name of the Wind"
+    },
+    {
+      word: "fresh",
+      quote: "But he couldn't make himself believe it. And as Fireheart padded more slowly over to the fresh kill pile, he wished to the tip of his claws that he could be freed from the burden of what he knew.",
+      author: "Erin Hunter",
+      series: "The Prophecies Begin",
+      book: "Forest of Secrets"
+    },
+    {
+      word: "admit",
+      quote: "'I will admit, I’ve never had a studen offer himself up for a vicious beating in order to prove he’s worth my time.'<br>'That was nothing. Once I jumped off a roof.'",
+      author: "Patrick Rothfuss",
+      series: "The Kingkiller Chronicle",
+      book: "The Wise Man's Fear"
+    },
+    {
+      word: "trust",
+      quote: "You tried to help the people of the market. You mostly failed. This is life. The longer you live, the more you fail. Failure is the mark of a life well lived. In turn, the only way to live without failure is to be of no use to anyone. Trust me, I've practiced",
       author: "Brandon Sanderson",
       series: "Stormlight Archive",
-      book: "Wind and Truth"
-    },
+      book: "Words of Radiance"
+    },      
 ]
 
 const WORD_LENGTH = 5
@@ -13387,7 +13940,7 @@ const DANCE_ANIMATION_DURATION = 500
 const keyboard = document.querySelector("[data-keyboard]")
 const alertContainer = document.querySelector("[data-alert-container]")
 const endAlertContainer = document.querySelector("[win-alert-container]")
-const offsetFromDate = new Date(2026, 11, 20)
+const offsetFromDate = new Date(2026, 11, 25)
 
 const pageDateStr = document.querySelector("[page-date]").textContent.split(" ")[1]
 const pageKey = pageDateStr
